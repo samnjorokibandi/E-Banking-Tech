@@ -32,7 +32,7 @@ A secure, full‑featured **E‑Banking System** built with the MERN stack and i
 - **Auth & Security**: JWT, bcrypt-hashing, validation middleware, cookie  
 - **Tooling**: Git, render, firebase and Github 
 
-## 🎯 Getting Started
+##  Getting Started
 ## project structure
 
 
