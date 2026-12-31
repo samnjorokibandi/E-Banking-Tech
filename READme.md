@@ -2,7 +2,7 @@
 
 A secure, full‑featured **E‑Banking System** built with the MERN stack and incorporating Next js  fro admin panel— empower users to register, authenticate, and manage financial transactions seamlessly.
 
-## 🚀 Features
+##  Features
 
 - **User Authentication & Profile Management**  
   - Secure JWT-based registration/login  
@@ -27,8 +27,8 @@ A secure, full‑featured **E‑Banking System** built with the MERN stack and i
 ## 🛠️ Tech Stack
 
 - **Frontend**: React.js (Vite, Bootstrap/Tailwind CSS), Next.js 
-- **Backend**: Node.js, Express.js  
-- **Database**: MongoDB via Mongoose  
+- **Backend**: Node.js, Express.js, Typescript 
+- **Database**: MongoDB via Mongoose, Postgre Database  
 - **Auth & Security**: JWT, bcrypt-hashing, validation middleware, cookie  
 - **Tooling**: Git, render, firebase and Github 
 
